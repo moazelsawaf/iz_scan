@@ -4,20 +4,20 @@ version: 0.0.3
 homepage: "https://github.com/Zhamshid/iz_scan/"
 
 environment:
-  sdk: '>=3.1.4 <4.0.0'
+  sdk: ^3.9.2
   flutter: '>=3.3.0'
 
 dependencies:
   flutter:
     sdk: flutter
-  json_annotation: ^4.8.1
+  json_annotation: ^4.9.0
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
-  flutter_lints: ^2.0.0
-  json_serializable: ^6.7.1
-  build_runner: any
+  flutter_lints: ^6.0.0
+  json_serializable: ^6.11.1
+  build_runner: ^2.10.1
 
 # For information on the generic Dart part of this file, see the
 # following page: https://dart.dev/tools/pub/pubspec
