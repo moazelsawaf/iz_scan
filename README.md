@@ -75,7 +75,7 @@ GestureDetector(onTap: () => await IZScan.startCardScan(),)
 ## Platform-specific Requirements
 ### Android:
 
-Minimum SDK Version:minSdkVersion 21 or higher.
+Minimum SDK Version:minSdkVersion 24 or higher.
 
 Ensure the following permissions are added to your AndroidManifest.xml file:
 
@@ -99,12 +99,12 @@ Add the following entry to your ```Info.plist``` file:
 <string>We need access to your camera to scan credit/debit cards.</string>
 ```
 Integration Tips
-For Android, make sure that your minSdk in the app's build.gradle ```android/build.gradle``` is set to 21 or higher:
+For Android, make sure that your minSdk in the app's build.gradle ```android/build.gradle``` is set to 24 or higher:
 
 ```gradle
 android {
     defaultConfig {
-        minSdkVersion 21
+        minSdkVersion 24
         // other configurations...
     }
 }
