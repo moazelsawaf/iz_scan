@@ -52,9 +52,9 @@ android {
     dependencies {
         testImplementation 'org.jetbrains.kotlin:kotlin-test'
         testImplementation 'org.mockito:mockito-core:5.0.0'
-        implementation 'com.getbouncer:cardscan-ui:2.1.0004'
-        implementation 'com.getbouncer:tensorflow-lite:2.1.0004'
-        implementation "com.getbouncer:scan-payment-full:2.1.0004"
+        implementation 'com.getbouncer:cardscan-ui:2.2.0003'
+        implementation 'com.getbouncer:tensorflow-lite:2.2.0003'
+        implementation "com.getbouncer:scan-payment-full:2.2.0003"
     }
 
     testOptions {

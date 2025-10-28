@@ -113,9 +113,9 @@ and implement this dependencies in the app's build.gradle ```android/build.gradl
 
 ```gradle
 dependencies {
-    implementation 'com.getbouncer:cardscan-ui:2.1.0004'
-    implementation 'com.getbouncer:tensorflow-lite:2.1.0004'
-    implementation "com.getbouncer:scan-payment-full:2.1.0004"
+    implementation 'com.getbouncer:cardscan-ui:2.2.0003'
+    implementation 'com.getbouncer:tensorflow-lite:2.2.0003'
+    implementation "com.getbouncer:scan-payment-full:2.2.0003"
 }
 ```
 
@@ -130,4 +130,3 @@ Refer to the Flutter documentation for more information on Flutter development. 
 # Credits
 * Android: [https://github.com/getbouncer/cardscan-android](https://github.com/getbouncer/cardscan-android)
 * iOS: [https://github.com/getbouncer/cardscan-ios](https://github.com/getbouncer/cardscan-ios)
-
